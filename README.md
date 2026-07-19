@@ -200,6 +200,10 @@ Password:123456
 
 ![Employees](screenshots/employees.png)
 
+### Add Employees
+
+![AddEmployees](screenshots/add-employee.png)
+
 ### Organization Tree
 
 ![Organization Tree](screenshots/organization-tree.png)
