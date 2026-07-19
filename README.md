@@ -166,27 +166,43 @@ npm run dev
 ### Super Admin
 
 ```
-Email:
-Password:
+Email:superadmin@example.com
+Password:123456
 ```
 
 ### HR Manager
 
 ```
-Email:
-Password:
+Email:hr@example.com
+Password:123456
 ```
 
 ### Employee
 
 ```
-Email:
-Password:
+Email:employee@example.com
+Password:123456
 ```
 
-(Add your demo credentials here.)
-
 ---
+
+## Screenshots
+
+### Login
+
+![Login](screenshots/login.png)
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Employees
+
+![Employees](screenshots/employees.png)
+
+### Organization Tree
+
+![Organization Tree](screenshots/organization-tree.png)
 
 ## Future Improvements
 
